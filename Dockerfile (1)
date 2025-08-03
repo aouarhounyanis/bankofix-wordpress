@@ -1,0 +1,5 @@
+# Utilisation de l'image officielle WordPress
+FROM wordpress:latest
+
+# Copie des fichiers personnalisés (ex: thème, plugins, uploads)
+COPY ./wp-content /var/www/html/wp-content
